@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T13:10:03.665Z",
+ "updated": "2026-12-20T14:36:20.201Z",
  "groups": [
   {
    "name": "Infinite Space",
@@ -8,107 +8,117 @@
     {
      "file": "groups/01-Infinite-Space/Space-1.jpg",
      "thumb": "thumbs/01-Infinite-Space/Space-1.jpg",
-     "title": "Space (1)"
+     "title": "Star Cluster"
     },
     {
      "file": "groups/01-Infinite-Space/Space-2.jpg",
      "thumb": "thumbs/01-Infinite-Space/Space-2.jpg",
-     "title": "Space (2)"
+     "title": "Andromeda Galaxy"
     },
     {
      "file": "groups/01-Infinite-Space/Space-3.jpg",
      "thumb": "thumbs/01-Infinite-Space/Space-3.jpg",
-     "title": "Space (3)"
+     "title": "Blue Planet"
     },
     {
      "file": "groups/01-Infinite-Space/Space-4.jpg",
      "thumb": "thumbs/01-Infinite-Space/Space-4.jpg",
-     "title": "Space (4)"
+     "title": "Earth Morning"
+    },
+    {
+     "file": "groups/01-Infinite-Space/gargantua-black-3840x2160-11455.jpg",
+     "thumb": "thumbs/01-Infinite-Space/gargantua-black-3840x2160-11455.jpg",
+     "title": "Gargantua Black Hole"
     }
    ]
   },
   {
-   "name": "Night Sky",
+   "name": "Night Skies & Peaks",
    "files": [
-    {
-     "file": "groups/02-Night-Sky/NightSky-1.jpg",
-     "thumb": "thumbs/02-Night-Sky/NightSky-1.jpg",
-     "title": "NightSky (1)"
-    },
     {
      "file": "groups/02-Night-Sky/NightSky-2.jpg",
      "thumb": "thumbs/02-Night-Sky/NightSky-2.jpg",
-     "title": "NightSky (2)"
+     "title": "Starry Sky Lavender Field"
     },
     {
      "file": "groups/02-Night-Sky/NightSky-3.jpg",
      "thumb": "thumbs/02-Night-Sky/NightSky-3.jpg",
-     "title": "NightSky (3)"
+     "title": "Night Mountain"
     },
     {
      "file": "groups/02-Night-Sky/NightSky-4.jpg",
      "thumb": "thumbs/02-Night-Sky/NightSky-4.jpg",
-     "title": "NightSky (4)"
+     "title": "MilkyWay Horizon"
+    },
+    {
+     "file": "groups/02-Night-Sky/bonsai-rock-milky-3840x2160-21130.jpg",
+     "thumb": "thumbs/02-Night-Sky/bonsai-rock-milky-3840x2160-21130.jpg",
+     "title": "Rocky Lake MilkyWay"
+    },
+    {
+     "file": "groups/02-Night-Sky/snow-mountains-3840x2160-25876.jpg",
+     "thumb": "thumbs/02-Night-Sky/snow-mountains-3840x2160-25876.jpg",
+     "title": "Snow Mountains"
     }
    ]
   },
   {
-   "name": "Pastel Paintings",
+   "name": "Classic Art & Landscapes",
    "files": [
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-01.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-01.jpg",
-     "title": "LG ART 4k 01"
+     "title": "The Starry Night (Vincent van Gogh, 1889)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-02.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-02.jpg",
-     "title": "LG ART 4k 02"
+     "title": "Starry Night Over the Rhône (Vincent van Gogh, 1888)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-03.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-03.jpg",
-     "title": "LG ART 4k 03"
+     "title": "Sunset Forest"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-04.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-04.jpg",
-     "title": "LG ART 4k 04"
+     "title": "The Red Vineyard (Vincent van Gogh, 1888)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-05.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-05.jpg",
-     "title": "LG ART 4k 05"
+     "title": "Meadow at Bezons (Claude Monet, 1874)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-06.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-06.jpg",
-     "title": "LG ART 4k 06"
+     "title": "The Park (Gustav Klimt, 1910)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-07.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-07.jpg",
-     "title": "LG ART 4k 07"
+     "title": "Farm Garden with Sunflowers (Gustav Klimt, 1905–1906)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-08.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-08.jpg",
-     "title": "LG ART 4k 08"
+     "title": "Irises (Vincent van Gogh, 1889)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-09.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-09.jpg",
-     "title": "LG ART 4k 09"
+     "title": "The Skiff (La Yole) (Pierre-Auguste Renoir, 1875)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-10.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-10.jpg",
-     "title": "LG ART 4k 10"
+     "title": "Hotel des Roches Noires (Trouville, 1870)"
     },
     {
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-11.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-11.jpg",
-     "title": "LG ART 4k 11"
+     "title": "Terraced Rice Fields"
     }
    ]
   }
