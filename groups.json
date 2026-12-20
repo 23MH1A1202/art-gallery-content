@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "updated": "2026-12-20T12:38:59.118Z",
+ "groups": [
+  {
+   "name": "Infinite Space",
+   "files": [
+    {
+     "file": "groups/01-Infinite-Space/Space-1.jpg",
+     "thumb": "thumbs/01-Infinite-Space/Space-1.jpg",
+     "title": "Space (1)"
+    },
+    {
+     "file": "groups/01-Infinite-Space/Space-2.jpg",
+     "thumb": "thumbs/01-Infinite-Space/Space-2.jpg",
+     "title": "Space (2)"
+    },
+    {
+     "file": "groups/01-Infinite-Space/Space-3.jpg",
+     "thumb": "thumbs/01-Infinite-Space/Space-3.jpg",
+     "title": "Space (3)"
+    },
+    {
+     "file": "groups/01-Infinite-Space/Space-4.jpg",
+     "thumb": "thumbs/01-Infinite-Space/Space-4.jpg",
+     "title": "Space (4)"
+    }
+   ]
+  },
+  {
+   "name": "Night Sky",
+   "files": [
+    {
+     "file": "groups/02-Night-Sky/NightSky-1.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-1.jpg",
+     "title": "NightSky (1)"
+    },
+    {
+     "file": "groups/02-Night-Sky/NightSky-2.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-2.jpg",
+     "title": "NightSky (2)"
+    },
+    {
+     "file": "groups/02-Night-Sky/NightSky-3.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-3.jpg",
+     "title": "NightSky (3)"
+    },
+    {
+     "file": "groups/02-Night-Sky/NightSky-4.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-4.jpg",
+     "title": "NightSky (4)"
+    }
+   ]
+  }
+ ]
+}
