@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T12:38:59.118Z",
+ "updated": "2026-12-20T13:10:03.665Z",
  "groups": [
   {
    "name": "Infinite Space",
@@ -49,6 +49,66 @@
      "file": "groups/02-Night-Sky/NightSky-4.jpg",
      "thumb": "thumbs/02-Night-Sky/NightSky-4.jpg",
      "title": "NightSky (4)"
+    }
+   ]
+  },
+  {
+   "name": "Pastel Paintings",
+   "files": [
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-01.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-01.jpg",
+     "title": "LG ART 4k 01"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-02.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-02.jpg",
+     "title": "LG ART 4k 02"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-03.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-03.jpg",
+     "title": "LG ART 4k 03"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-04.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-04.jpg",
+     "title": "LG ART 4k 04"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-05.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-05.jpg",
+     "title": "LG ART 4k 05"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-06.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-06.jpg",
+     "title": "LG ART 4k 06"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-07.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-07.jpg",
+     "title": "LG ART 4k 07"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-08.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-08.jpg",
+     "title": "LG ART 4k 08"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-09.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-09.jpg",
+     "title": "LG ART 4k 09"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-10.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-10.jpg",
+     "title": "LG ART 4k 10"
+    },
+    {
+     "file": "groups/03-Pastel-Paintings/LG_ART-4k-11.jpg",
+     "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-11.jpg",
+     "title": "LG ART 4k 11"
     }
    ]
   }
