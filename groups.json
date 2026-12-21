@@ -1,20 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-20T14:36:20.201Z",
+ "updated": "2026-12-21T06:02:24.171Z",
  "groups": [
   {
    "name": "Infinite Space",
    "files": [
-    {
-     "file": "groups/01-Infinite-Space/Space-1.jpg",
-     "thumb": "thumbs/01-Infinite-Space/Space-1.jpg",
-     "title": "Star Cluster"
-    },
-    {
-     "file": "groups/01-Infinite-Space/Space-2.jpg",
-     "thumb": "thumbs/01-Infinite-Space/Space-2.jpg",
-     "title": "Andromeda Galaxy"
-    },
     {
      "file": "groups/01-Infinite-Space/Space-3.jpg",
      "thumb": "thumbs/01-Infinite-Space/Space-3.jpg",
@@ -29,6 +19,26 @@
      "file": "groups/01-Infinite-Space/gargantua-black-3840x2160-11455.jpg",
      "thumb": "thumbs/01-Infinite-Space/gargantua-black-3840x2160-11455.jpg",
      "title": "Gargantua Black Hole"
+    },
+    {
+     "file": "groups/01-Infinite-Space/carina-nebula-star-formation-astronomy-astrophysics-stars-3840x2160-4312.jpg",
+     "thumb": "thumbs/01-Infinite-Space/carina-nebula-star-formation-astronomy-astrophysics-stars-3840x2160-4312.jpg",
+     "title": "Carina Nebula Star Formation Astronomy Astrophysics Stars 3840x2160 4312"
+    },
+    {
+     "file": "groups/01-Infinite-Space/gargantua-black-3840x2160-9621.jpg",
+     "thumb": "thumbs/01-Infinite-Space/gargantua-black-3840x2160-9621.jpg",
+     "title": "Gargantua Black Hole"
+    },
+    {
+     "file": "groups/01-Infinite-Space/lagoon-nebula-interstellar-cloud-constellation-astronomical-3840x2160-1188.jpg",
+     "thumb": "thumbs/01-Infinite-Space/lagoon-nebula-interstellar-cloud-constellation-astronomical-3840x2160-1188.jpg",
+     "title": "Lagoon Nebula Interstellar Cloud Constellation"
+    },
+    {
+     "file": "groups/01-Infinite-Space/planet-earth-dark-3840x2160-26342.jpg",
+     "thumb": "thumbs/01-Infinite-Space/planet-earth-dark-3840x2160-26342.jpg",
+     "title": "Planet Earth Dark"
     }
    ]
   },
