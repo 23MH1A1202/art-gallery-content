@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-12-21T06:40:16.755Z",
+ "updated": "2026-12-21T07:07:56.706Z",
  "groups": [
+  {
+   "name": "Animals",
+   "files": [
+    {
+     "file": "groups/Animals/bengal-tiger-forest-predator-jungle-wild-cat-5k-3840x2160-8605.jpg",
+     "thumb": "thumbs/Animals/bengal-tiger-forest-predator-jungle-wild-cat-5k-3840x2160-8605.jpg",
+     "title": "Bengal Tiger Forest Predator Jungle Wild Cat"
+    },
+    {
+     "file": "groups/Animals/blue-and-yellow-macaw-macaw-colorful-background-color-burst-3840x2160-7438.jpg",
+     "thumb": "thumbs/Animals/blue-and-yellow-macaw-macaw-colorful-background-color-burst-3840x2160-7438.jpg",
+     "title": "Blue And Yellow Macaw Macaw Colorful Background Color Burst"
+    },
+    {
+     "file": "groups/Animals/blue-peacock-peafowl-beautiful-green-feathers-closeup-bird-3840x2160-2143.jpg",
+     "thumb": "thumbs/Animals/blue-peacock-peafowl-beautiful-green-feathers-closeup-bird-3840x2160-2143.jpg",
+     "title": "Blue Peacock Beautiful Green Feathers Closeup Bird"
+    },
+    {
+     "file": "groups/Animals/cheetah-closeup-4200x2160-13237.jpg",
+     "thumb": "thumbs/Animals/cheetah-closeup-4200x2160-13237.jpg",
+     "title": "Cheetah Closeup"
+    },
+    {
+     "file": "groups/Animals/lion-sleeping-lion-barbary-lion-african-lion-5k-3840x2160-8812.jpg",
+     "thumb": "thumbs/Animals/lion-sleeping-lion-barbary-lion-african-lion-5k-3840x2160-8812.jpg",
+     "title": "African Lion"
+    },
+    {
+     "file": "groups/Animals/macaw-birds-bird-couple-nest-tree-branch-forest-5k-3840x2160-8650.jpg",
+     "thumb": "thumbs/Animals/macaw-birds-bird-couple-nest-tree-branch-forest-5k-3840x2160-8650.jpg",
+     "title": "Macaw Birds Bird Couple Nest Tree Branch Forest"
+    },
+    {
+     "file": "groups/Animals/red-fox-wild-animals-fox-pair-3840x2160-7796.jpg",
+     "thumb": "thumbs/Animals/red-fox-wild-animals-fox-pair-3840x2160-7796.jpg",
+     "title": "Red Fox Wild Animals"
+    },
+    {
+     "file": "groups/Animals/tiger-face-majestic-3840x2160-13100.jpg",
+     "thumb": "thumbs/Animals/tiger-face-majestic-3840x2160-13100.jpg",
+     "title": "Tiger Face Majestic"
+    },
+    {
+     "file": "groups/Animals/white-swiss-shepherd-dog-breed-dog-berger-blanc-suisse-3840x2160-9102.jpg",
+     "thumb": "thumbs/Animals/white-swiss-shepherd-dog-breed-dog-berger-blanc-suisse-3840x2160-9102.jpg",
+     "title": "White Swiss Shepherd Dog"
+    },
+    {
+     "file": "groups/Animals/wild-horses-pair-brown-horses-stallion-digital-paint-mane-3840x2160-5694.jpg",
+     "thumb": "thumbs/Animals/wild-horses-pair-brown-horses-stallion-digital-paint-mane-3840x2160-5694.jpg",
+     "title": "Brown Horses Stallion Digital Paint"
+    }
+   ]
+  },
+  {
+   "name": "Night Skies & Peaks",
+   "files": [
+    {
+     "file": "groups/02-Night-Sky/NightSky-2.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-2.jpg",
+     "title": "Starry Sky Lavender Field"
+    },
+    {
+     "file": "groups/02-Night-Sky/NightSky-3.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-3.jpg",
+     "title": "Night Mountain"
+    },
+    {
+     "file": "groups/02-Night-Sky/NightSky-4.jpg",
+     "thumb": "thumbs/02-Night-Sky/NightSky-4.jpg",
+     "title": "MilkyWay Horizon"
+    },
+    {
+     "file": "groups/02-Night-Sky/bonsai-rock-milky-3840x2160-21130.jpg",
+     "thumb": "thumbs/02-Night-Sky/bonsai-rock-milky-3840x2160-21130.jpg",
+     "title": "Rocky Lake MilkyWay"
+    },
+    {
+     "file": "groups/02-Night-Sky/snow-mountains-3840x2160-25876.jpg",
+     "thumb": "thumbs/02-Night-Sky/snow-mountains-3840x2160-25876.jpg",
+     "title": "Snow Mountains"
+    }
+   ]
+  },
   {
    "name": "Infinite Space",
    "files": [
@@ -39,36 +124,6 @@
      "file": "groups/01-Infinite-Space/planet-earth-dark-3840x2160-26342.jpg",
      "thumb": "thumbs/01-Infinite-Space/planet-earth-dark-3840x2160-26342.jpg",
      "title": "Planet Earth Dark"
-    }
-   ]
-  },
-  {
-   "name": "Night Skies & Peaks",
-   "files": [
-    {
-     "file": "groups/02-Night-Sky/NightSky-2.jpg",
-     "thumb": "thumbs/02-Night-Sky/NightSky-2.jpg",
-     "title": "Starry Sky Lavender Field"
-    },
-    {
-     "file": "groups/02-Night-Sky/NightSky-3.jpg",
-     "thumb": "thumbs/02-Night-Sky/NightSky-3.jpg",
-     "title": "Night Mountain"
-    },
-    {
-     "file": "groups/02-Night-Sky/NightSky-4.jpg",
-     "thumb": "thumbs/02-Night-Sky/NightSky-4.jpg",
-     "title": "MilkyWay Horizon"
-    },
-    {
-     "file": "groups/02-Night-Sky/bonsai-rock-milky-3840x2160-21130.jpg",
-     "thumb": "thumbs/02-Night-Sky/bonsai-rock-milky-3840x2160-21130.jpg",
-     "title": "Rocky Lake MilkyWay"
-    },
-    {
-     "file": "groups/02-Night-Sky/snow-mountains-3840x2160-25876.jpg",
-     "thumb": "thumbs/02-Night-Sky/snow-mountains-3840x2160-25876.jpg",
-     "title": "Snow Mountains"
     }
    ]
   },
@@ -129,61 +184,6 @@
      "file": "groups/03-Pastel-Paintings/LG_ART-4k-11.jpg",
      "thumb": "thumbs/03-Pastel-Paintings/LG_ART-4k-11.jpg",
      "title": "Terraced Rice Fields"
-    }
-   ]
-  },
-  {
-   "name": "Animals",
-   "files": [
-    {
-     "file": "groups/Animals/bengal-tiger-forest-predator-jungle-wild-cat-5k-3840x2160-8605.jpg",
-     "thumb": "thumbs/Animals/bengal-tiger-forest-predator-jungle-wild-cat-5k-3840x2160-8605.jpg",
-     "title": "Bengal Tiger Forest Predator Jungle Wild Cat"
-    },
-    {
-     "file": "groups/Animals/blue-and-yellow-macaw-macaw-colorful-background-color-burst-3840x2160-7438.jpg",
-     "thumb": "thumbs/Animals/blue-and-yellow-macaw-macaw-colorful-background-color-burst-3840x2160-7438.jpg",
-     "title": "Blue And Yellow Macaw Macaw Colorful Background Color Burst"
-    },
-    {
-     "file": "groups/Animals/blue-peacock-peafowl-beautiful-green-feathers-closeup-bird-3840x2160-2143.jpg",
-     "thumb": "thumbs/Animals/blue-peacock-peafowl-beautiful-green-feathers-closeup-bird-3840x2160-2143.jpg",
-     "title": "Blue Peacock Beautiful Green Feathers Closeup Bird"
-    },
-    {
-     "file": "groups/Animals/cheetah-closeup-4200x2160-13237.jpg",
-     "thumb": "thumbs/Animals/cheetah-closeup-4200x2160-13237.jpg",
-     "title": "Cheetah Closeup"
-    },
-    {
-     "file": "groups/Animals/lion-sleeping-lion-barbary-lion-african-lion-5k-3840x2160-8812.jpg",
-     "thumb": "thumbs/Animals/lion-sleeping-lion-barbary-lion-african-lion-5k-3840x2160-8812.jpg",
-     "title": "African Lion"
-    },
-    {
-     "file": "groups/Animals/macaw-birds-bird-couple-nest-tree-branch-forest-5k-3840x2160-8650.jpg",
-     "thumb": "thumbs/Animals/macaw-birds-bird-couple-nest-tree-branch-forest-5k-3840x2160-8650.jpg",
-     "title": "Macaw Birds Bird Couple Nest Tree Branch Forest"
-    },
-    {
-     "file": "groups/Animals/red-fox-wild-animals-fox-pair-3840x2160-7796.jpg",
-     "thumb": "thumbs/Animals/red-fox-wild-animals-fox-pair-3840x2160-7796.jpg",
-     "title": "Red Fox Wild Animals"
-    },
-    {
-     "file": "groups/Animals/tiger-face-majestic-3840x2160-13100.jpg",
-     "thumb": "thumbs/Animals/tiger-face-majestic-3840x2160-13100.jpg",
-     "title": "Tiger Face Majestic"
-    },
-    {
-     "file": "groups/Animals/white-swiss-shepherd-dog-breed-dog-berger-blanc-suisse-3840x2160-9102.jpg",
-     "thumb": "thumbs/Animals/white-swiss-shepherd-dog-breed-dog-berger-blanc-suisse-3840x2160-9102.jpg",
-     "title": "White Swiss Shepherd Dog"
-    },
-    {
-     "file": "groups/Animals/wild-horses-pair-brown-horses-stallion-digital-paint-mane-3840x2160-5694.jpg",
-     "thumb": "thumbs/Animals/wild-horses-pair-brown-horses-stallion-digital-paint-mane-3840x2160-5694.jpg",
-     "title": "Brown Horses Stallion Digital Paint"
     }
    ]
   }
